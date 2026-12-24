@@ -1,0 +1,6 @@
+{
+  "name": "Academic & Faculty Portfolio Suite",
+  "description": "A showcase hub featuring four modern, responsive Engineering College Faculty Portfolio templates—two single-page and two multi-page designs—crafted for professors, researchers, and academic leaders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
